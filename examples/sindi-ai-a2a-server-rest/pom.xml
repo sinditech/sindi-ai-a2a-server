@@ -3,7 +3,7 @@
 	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
 	<modelVersion>4.0.0</modelVersion>
 	<parent>
-		<groupId>za.co.sindi</groupId>
+		<groupId>za.co.sindi.ai.a2a</groupId>
 		<artifactId>sindi-ai-a2a-examples</artifactId>
 		<version>0.0.1-SNAPSHOT</version>
 	</parent>
@@ -19,11 +19,11 @@
 			<scope>provided</scope>
 		</dependency>
 		<dependency>
-			<groupId>za.co.sindi</groupId>
+			<groupId>za.co.sindi.ai.a2a</groupId>
 			<artifactId>sindi-ai-a2a-server-runtime-rest-json-rpc</artifactId>
 		</dependency>
 		<dependency>
-			<groupId>za.co.sindi</groupId>
+			<groupId>za.co.sindi.ai.a2a.examples</groupId>
 			<artifactId>hello-world-agent</artifactId>
 			<version>${project.version}</version>
 		</dependency>

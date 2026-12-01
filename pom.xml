@@ -2,7 +2,7 @@
 	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
 	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
 	<modelVersion>4.0.0</modelVersion>
-	<groupId>za.co.sindi</groupId>
+	<groupId>za.co.sindi.ai.a2a</groupId>
 	<artifactId>sindi-ai-a2a-server</artifactId>
 	<version>0.0.3</version>
 	<packaging>pom</packaging>
@@ -78,19 +78,19 @@
 			</dependency>
 			
 			<dependency>
-				<groupId>za.co.sindi</groupId>
+				<groupId>za.co.sindi.ai.a2a</groupId>
 				<artifactId>sindi-ai-a2a-server-core</artifactId>
 				<version>${project.version}</version><!-- was 0.0.2 -->
 			</dependency>
 			
 			<dependency>
-				<groupId>za.co.sindi</groupId>
+				<groupId>za.co.sindi.ai.a2a</groupId>
 				<artifactId>sindi-ai-a2a-server-spi</artifactId>
 				<version>${project.version}</version>
 			</dependency>
 			
 			<dependency>
-				<groupId>za.co.sindi</groupId>
+				<groupId>za.co.sindi.ai.a2a</groupId>
 				<artifactId>sindi-ai-a2a-server-runtime</artifactId>
 				<version>${project.version}</version>
 			</dependency>

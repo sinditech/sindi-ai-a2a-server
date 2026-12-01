@@ -3,7 +3,7 @@
 	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
 	<modelVersion>4.0.0</modelVersion>
 	<parent>
-		<groupId>za.co.sindi</groupId>
+		<groupId>za.co.sindi.ai.a2a</groupId>
 		<artifactId>sindi-ai-a2a-server</artifactId>
 		<version>0.0.1-SNAPSHOT</version>
 	</parent>
@@ -28,7 +28,7 @@
 			<scope>provided</scope>
 		</dependency>
 		<dependency>
-			<groupId>za.co.sindi</groupId>
+			<groupId>za.co.sindi.ai.a2a</groupId>
 			<artifactId>sindi-ai-a2a-server-spi</artifactId>
 		</dependency>
 	</dependencies>
